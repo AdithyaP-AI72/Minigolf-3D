@@ -65,7 +65,7 @@ https://youtu.be/YReTVumvNHw?si=aJJyvZhBvchOk-ED
 1.  **Clone the Repository**
 
     ```bash
-    git clone [https://github.com/Udit-H/CloneFest-Week-3.git](https://github.com/Udit-H/CloneFest-Week-3.git)
+    git clone [https://github.com/AdithyaP-AI72/Minigolf-3D_CloneFest-Week-3.git](https://github.com/AdithyaP-AI72/Minigolf-3D_CloneFest-Week-3.git)
     cd CloneFest-Week-3
     ```
 
